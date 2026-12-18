@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://icd-skincare-malaysia.vercel.app/sitemap.xml
